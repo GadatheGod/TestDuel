@@ -1,0 +1,6 @@
+<testsuites><testsuite name="checkout">
+  <testcase classname="checkout" name="test_apply_coupon" time="0.05"><failure/></testcase>
+  <testcase classname="checkout" name="test_charge_card" time="0.06"/>
+  <testcase classname="checkout" name="test_create_order" time="0.84"/>
+  <testcase classname="checkout" name="test_refund_order" time="0.10"/>
+</testsuite></testsuites>
