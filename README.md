@@ -1,3 +1,7 @@
+<div align="center">
+<img src="assets/banner.svg" alt="TestDuel — XML vs XLSX facing off with clash sparks and a diff counter" width="100%"/>
+</div>
+
 # TestDuel
 
 **See what broke between two test runs.**
